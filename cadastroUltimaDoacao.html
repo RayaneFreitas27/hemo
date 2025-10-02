@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./css/cadastroUltimaDoacao.css">
+  <title>{{ Titulo }}</title>
+</head>
+<body>
+<header class="menu">
+  <a href="home.html"><img class="logo" src="./img/logo.png"></a>
+  <nav class="abas">
+    <ul>
+      <li><a href="ondedoar.html"> Onde Doar</a></li>
+      <li><a href="comodoar.html">Como Doar</a></li>
+      <li><a href="quempode.html">Quem Pode Doar</a></li>
+      <li><a href="hemocentros.html">Hemocentros Próximos</a></li>
+      <li><a href="campanhas.html">Campanhas</a></li>
+      <li><a href="ultimadoacao.html">Última Doação</a></li>
+
+    </ul>
+  </nav>
+</header>
+<div class="usuario-card" >
+  <div class="page-header">
+    <h1>{{ Titulo }}</h1>
+  </div>
+  <form action="ultimadoacao.html" method="post">
+    <fieldset>
+      <div class="form-group">
+        <label for ="id">ID: </label>
+        <input type="number" name="id" id ="id" required>
+      </div>
+      <div class="form-group">
+        <label for="id_usuario">Id do Usuário: </label>
+        <input type="number" name="id_usuario" id="id_usuario" required >
+      </div>
+      <div class="form-group">
+        <label for ="data">Data da Última Doação: </label>
+        <input type="date" name="data" id ="data" required>
+      </div>
+
+
+      <button type="submit" class="botao">Enviar</button>
+    </fieldset>
+
+
+  </form>
+</div>
+
+<footer>
+  <p>© 2025 HemoVida. Todos os direitos reservados</p>
+  <nav>
+    <a href="#">Privacidade</a>
+    <a href="#">Termos</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="social">
+    <a href="#"><img src="./img/facebook.png" alt="Facebook"></a>
+    <a href="#"><img src="./img/X.png" alt="X"></a>
+    <a href="#"><img src="./img/insta.png" alt="Instagram"></a>
+  </div>
+</footer>
+
+</body>
+</html>

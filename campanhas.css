@@ -1,0 +1,128 @@
+
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.btn-add {
+    background-color: #d62828; /* vermelho */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 30px;
+    text-decoration: none;
+    width: 100px;
+}
+
+.btn-add:hover {
+    background-color: #b91c1c;
+}
+
+.titulo {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 44px;
+    margin-top:44px
+}
+
+.botoes-campanhas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-campanha {
+    background-color: #d62828; /* vermelho */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    width: 200px;
+}
+
+.btn-campanha:hover {
+    background-color: #b91c1c;
+}
+.menu img {
+    width: 150px;
+    height: 150px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    margin-top: 60px;
+    margin-bottom: 0px;
+
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+footer nav           {
+    margin-top: 5px;
+}
+
+footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+footer img{
+    width: 80px;
+    height: 80px;
+}
